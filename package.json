@@ -1,0 +1,16 @@
+{
+  "name": "solid-architecture",
+  "version": "1.0.0",
+  "description": "Proyecto Integrador SOLID & Arquitectura Limpia - Reserva Ecologica Vida Natural",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "keywords": ["solid", "clean-architecture", "typescript"],
+  "author": "Reishel Tipan",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
